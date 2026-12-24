@@ -1,0 +1,32 @@
+{
+  "default_cascade": [
+    "M8 (Hybrid Ensemble)",
+    "M2 (Demographic Popularity)",
+    "M1 (Bayesian Popularity)"
+  ],
+  "hybrid_weights": {
+    "M4_content": 0.45,
+    "M5_item_knn": 0.35,
+    "bayesian_prior": 0.12,
+    "engagement_prior": 0.08
+  },
+  "architectures": {
+    "opt1": "Option 1: 3-Tier Cascade Fallback (M8 -> M2 -> M1)",
+    "opt2": "Option 2: Two-Stage Retrieval + Reranking (M4+M5 -> M8)",
+    "opt3": "Option 3: Interactive Mode-Switcher (M1..M10 Lab)",
+    "opt4": "Option 4: Diversity & Coverage-Boosted Hybrid (M8 + Author Cap/Novelty)",
+    "opt5": "Option 5: Precomputed Offline Lookup + Live Cold-Start Scoring"
+  },
+  "models": {
+    "M1": "Family 1 | M1: Bayesian Popularity",
+    "M2": "Family 1 | M2: Demographic Popularity",
+    "M3": "Family 2 | M3: TF-IDF Metadata",
+    "M4": "Family 2 | M4: Author & Era Boosted",
+    "M5": "Family 3 | M5: Item-KNN",
+    "M6": "Family 3 | M6: User-KNN",
+    "M7": "Family 4 | M7: TruncatedSVD",
+    "M8": "Family 4 | M8: Hybrid Ensemble",
+    "M9": "Family 5 | M9: NCF (MLP)",
+    "M10": "Family 5 | M10: Dense Metadata Emb"
+  }
+}
